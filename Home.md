@@ -1,0 +1,1 @@
+# 📑 Informe de Evaluación de Calidad – Proyecto Stellar (Código Abierto)
