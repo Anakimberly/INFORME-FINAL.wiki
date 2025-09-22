@@ -1,1 +1,1 @@
-# 📑 Informe de Evaluación de Calidad – Proyecto Stellar (Código Abierto)
+# 📑 Informe de Evaluación de Calidad – Proyecto Stellar (LumiFi Token Builder) basada en codigo abierto
